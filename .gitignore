@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.tmp/
+
+# One-off import analysis artifacts
+skills/*IMPORT_PLAN.md
+skills/*skill-fit.csv
